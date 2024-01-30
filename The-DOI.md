@@ -16,14 +16,12 @@ Assigning the DOI has different meanings for different "actors":<br>
 10.26346/1120-2726-114 or 10.26346/1120-2726-120<br> On the other hand, the **DOI metadata** is in a different format for each DOI RA; nonetheless, it has similar semantics by scope of application.<br>
 The DOI employs an internationally shared syntax that makes it immediately recognizable as such, and the combination of unique prefix and unique suffix within the prefix ensures the uniqueness of each individual DOI code.<br>
 
-![image](https://github.com/Ediser-mEDRA/mEDRA-service/assets/156318200/7c36fee8-ef3a-42c4-a54b-1f083353a1a6)
+<img width="450" alt="DOI name eng" src="https://github.com/Ediser-mEDRA/mEDRA-service/assets/156318200/87468e40-a082-4207-bba3-1f842e6826c3">
 
 The $${\color{blue}prefix \space \color{black}is \space composed \space by \space the \space \color{blue}directory \space indicator \space \color{black}followed \space by \space the \space \color{blue}registrant \space code}$$
 The Directory indicator, distinguishes the DOIs within the Handle System resolution system. All DOIs must start with 10.
 Registrant code is unique to each registrant.  
 The suffix identifies a single entity, is created freely by the registrant, but must be unique within the prefix. The suffix must always be preceded by / 
-
-
 
 ## Registration Agencies
 Un'altra roba
